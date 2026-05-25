@@ -76,7 +76,7 @@ class _RecipeHomeScreenState extends State<RecipeHomeScreen> {
       ),
       body: Center(
         child: Container(
-          width: 390, // התאמה לגודל מובייל
+          width: 390, 
           padding: const EdgeInsets.all(16.0),
           child: Column(
             children: [
@@ -160,8 +160,8 @@ class RecipeDetailScreen extends StatelessWidget {
       ),
       body: Center(
         child: Container(
-          width: 390, // שמירה על גודל מובייל גם במסך החדש
-          child: SingleChildScrollView( // מאפשר גלילה למטה אם ההוראות ארוכות
+          width: 390, 
+          child: SingleChildScrollView( 
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
